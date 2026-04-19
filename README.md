@@ -8,7 +8,7 @@ This is my solution to the DWP cinema ticket coding exercise. The task was to im
 
 ## How I approached it
 
-My first instinct was to keep things simple and not over-engineer it. The brief asked for a `TicketService` implementation, so that's what I focused on.
+The brief asked for a `TicketService` implementation, so that's what I focused on.
 
 The one thing I did pull out into a separate class was the business logic. I didn't want all the validation and calculation sitting inside `TicketServiceImpl` — it would have made it harder to read and harder to test. So I created `TicketValidationService` to handle all of that, and kept `TicketServiceImpl` focused on just orchestrating the flow.
 
